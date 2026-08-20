@@ -1,4 +1,4 @@
-package com.in28minutes.microservice.currency_exchange_service;
+package com.in28minutes.microservices.currency_exchange_service;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
